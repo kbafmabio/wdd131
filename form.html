@@ -25,51 +25,78 @@
         <h1>product Review</h1>
     </header>
     <main>
-        <form action="review.html" method="get">
-            <label for="productname" id="productName"> Product Name
-            </label>
+
+        <form action="review.html" method="get" class="prev">
+
+            <!-- Product Name -->
+            <label for="productselect">Product Name</label>
             <select name="productname" id="productselect" required title="Choose a Product">
-                <option value="0">Choose a Product</option>
+                <option value="" disabled selected>Choose a Product</option>
                 <option value="1">Flux capacitor</option>
                 <option value="2">Power laces</option>
                 <option value="3">Time circuits</option>
                 <option value="4">Low voltage reactor</option>
                 <option value="5">Warp equalizer</option>
             </select>
-            <label for="overallrating"> Overall Rating
-            </label>
-            <div class="star">
-                <label for="onestar">☆</label>
-                <input type="radio" name="one" id="onestar" value="1" required>
-                <label for="twostars">☆☆</label>
-                <input type="radio" name="one" id="twostar" value="2" required>
-                <label for="treestars">☆☆☆</label>
-                <input type="radio" name="one" id="treestar" value="3" required>
-                <label for="fourstars">☆☆☆☆</label>
-                <input type="radio" name="one" id="fourstar" value="4" required>
-                <label for="fivestars">☆☆☆☆☆</label>
-                <input type="radio" name="one" id="fivestar" value="5" required>
-            </div>
-            <label for="date"> Date for Installation </label>
-            <input type="date" name="date" id="dateofins" required>
-            <label for="usefulfeatures"> Useful Features</label>
-            <input type="checkbox" id="durability" name="durability" value="1"> <label for="durability">
-                Durability</label>
-            <input type="checkbox" id="easeofuse" name="easeofuse" value="2"> <label for="easeof use">Ease of
-                use</label>
 
-            <input type="checkbox" id="performance" name="performance" value="3"> <label for="performance">
-                performance</label>
-            <input type="checkbox" id="design" name="design" value="4"> <label for="performance">
-                Design</label>
-            <label for="writtenreview">Written Review(optional)</label>
-            <input type="textarea" id="textarea" name="textarea">
-            <label for="yourname"> User Name(optional) </label>
+            <!-- Overall Rating -->
+            <fieldset>
+                <legend>Overall Rating</legend>
+
+                <div class="star">
+                    <input type="radio" name="rating" id="onestar" value="1" required>
+                    <label for="onestar">☆</label>
+
+                    <input type="radio" name="rating" id="twostar" value="2">
+                    <label for="twostar">☆☆</label>
+
+                    <input type="radio" name="rating" id="treestar" value="3">
+                    <label for="treestar">☆☆☆</label>
+
+                    <input type="radio" name="rating" id="fourstar" value="4">
+                    <label for="fourstar">☆☆☆☆</label>
+
+                    <input type="radio" name="rating" id="fivestar" value="5">
+                    <label for="fivestar">☆☆☆☆☆</label>
+                </div>
+            </fieldset>
+
+            <!-- Installation Date -->
+            <label for="dateofins">Date for Installation</label>
+            <input type="date" name="date" id="dateofins" required>
+
+            <!-- Useful Features -->
+            <fieldset>
+                <legend>Useful Features</legend>
+
+                <input type="checkbox" id="durability" name="features" value="Durability">
+                <label for="durability">Durability</label>
+
+                <input type="checkbox" id="easeofuse" name="features" value="Ease of Use">
+                <label for="easeofuse">Ease of Use</label>
+
+                <input type="checkbox" id="performance" name="features" value="Performance">
+                <label for="performance">Performance</label>
+
+                <input type="checkbox" id="design" name="features" value="Design">
+                <label for="design">Design</label>
+            </fieldset>
+
+            <!-- Written Review -->
+            <label for="writtenreview">
+                Written Review (optional)
+            </label>
+            <textarea name="writtenreview" id="writtenreview" rows="5"></textarea>
+
+            <!-- User Name -->
+            <label for="yourname">User Name (optional)</label>
             <input type="text" name="yourname" id="yourname">
 
-            <input type="submit" name="submit" id="submit" value="">
+            <!-- Submit Button -->
+            <input type="submit" name="submit" id="submit" value="Submit Review">
 
         </form>
+
 
     </main>
     <footer>
