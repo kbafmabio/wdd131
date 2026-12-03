@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/form.css">
 
+
     <script src="scripts/getdates.js" defer></script>
     <script src="scripts/form.js" defer></script>
 </head>
@@ -32,7 +33,7 @@
             <!-- Product Name -->
             <label for="productselect">Product Name</label>
             <select name="productname" id="productselect" required title="Choose a Product">
-                <option value="" disabled selected>Choose a Product</option>
+                <option value="">Choose a Product</option>
                 <option value="1">Flux capacitor</option>
                 <option value="2">Power laces</option>
                 <option value="3">Time circuits</option>
@@ -49,16 +50,17 @@
                     <label for="onestar"> <input type="radio" name="rating" id="onestar" value="1" required>☆</label>
 
 
-                    <label for="twostar"> <input type="radio" name="rating" id="twostar" value="2">☆☆</label>
+                    <label for="twostar"> <input type="radio" name="rating" id="twostar" value="2" required>☆☆</label>
 
 
-                    <label for="treestar"><input type="radio" name="rating" id="treestar" value="3">☆☆☆</label>
+                    <label for="treestar"><input type="radio" name="rating" id="treestar" value="3" required>☆☆☆</label>
 
-                    <label for="fourstar"><input type="radio" name="rating" id="fourstar" value="4">☆☆☆☆
+                    <label for="fourstar"><input type="radio" name="rating" id="fourstar" value="4" required>☆☆☆☆
                     </label>
 
 
-                    <label for="fivestar"> <input type="radio" name="rating" id="fivestar" value="5">☆☆☆☆☆</label>
+                    <label for="fivestar"> <input type="radio" name="rating" id="fivestar" value="5"
+                            required>☆☆☆☆☆</label>
                 </div>
             </fieldset>
 
@@ -72,13 +74,15 @@
                     <i>(check all that apply)</i>
                 </legend>
 
-                <label for="durability"> <input type="checkbox" id="durability" name="features"
-                        value="Durability">Durability</label>
-                <label for="easeofuse"> <input type="checkbox" id="easeofuse" name="features" value="Ease of Use">Ease
+                <label for="durability"> <input type="checkbox" id="durability" name="features" value="Durability"
+                        required>Durability</label>
+                <label for="easeofuse"> <input type="checkbox" id="easeofuse" name="features" value="Ease of Use"
+                        required>Ease
                     of Use</label>
-                <label for="performance"><input type="checkbox" id="performance" name="features"
-                        value="Performance">Performance</label>
-                <label for="design"><input type="checkbox" id="design" name="features" value="Design">Design</label>
+                <label for="performance"><input type="checkbox" id="performance" name="features" value="Performance"
+                        required>Performance</label>
+                <label for="design"><input type="checkbox" id="design" name="features" value="Design"
+                        required>Design</label>
             </fieldset>
 
             <!-- Written Review -->
