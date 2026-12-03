@@ -1,0 +1,57 @@
+@media screen and (min-width: 768px) {
+
+    .prev {
+        max-width: 700px;
+        margin: 30px auto;
+        padding: 30px;
+    }
+
+    .prev fieldset {
+        padding: 20px;
+        margin-bottom: 25px;
+    }
+
+    .prev label {
+        font-size: 1.1rem;
+    }
+
+    .prev input,
+    .prev select,
+    .prev textarea {
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    .prev input[type="text"],
+    .prev input[type="date"],
+    .prev input[type="email"],
+    .prev select,
+    .prev textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .prev input[type="submit"] {
+        width: auto;
+        padding: 12px 35px;
+        cursor: pointer;
+    }
+
+    .star {
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .star label {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .usefeat label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+}
