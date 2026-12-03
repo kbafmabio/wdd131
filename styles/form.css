@@ -88,19 +88,6 @@
 
 }
 
-.prev input[type="text"]:not(:placeholder-shown):valid {
-    background-color: var(--white);
-    color: var(--secondary-color);
-    border-color: var(--text-color);
-}
-
-.prev input[type="text"]:not(:placeholder-shown):invalid {
-    background-color: #fde2e4;
-    color: #9b1c1c;
-    border-color: #9b1c1c;
-}
-
-
 /*textarea*/
 .prevtexarea {
     min-height: 120px;
