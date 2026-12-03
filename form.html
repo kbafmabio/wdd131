@@ -40,24 +40,24 @@
             </select>
 
             <!-- Overall Rating -->
-            <fieldset>
+            <fieldset class="overat">
                 <legend>Overall Rating</legend>
 
                 <div class="star">
-                    <input type="radio" name="rating" id="onestar" value="1" required>
-                    <label for="onestar">☆</label>
 
-                    <input type="radio" name="rating" id="twostar" value="2">
-                    <label for="twostar">☆☆</label>
+                    <label for="onestar"> <input type="radio" name="rating" id="onestar" value="1" required>☆</label>
 
-                    <input type="radio" name="rating" id="treestar" value="3">
-                    <label for="treestar">☆☆☆</label>
 
-                    <input type="radio" name="rating" id="fourstar" value="4">
-                    <label for="fourstar">☆☆☆☆</label>
+                    <label for="twostar"> <input type="radio" name="rating" id="twostar" value="2">☆☆</label>
 
-                    <input type="radio" name="rating" id="fivestar" value="5">
-                    <label for="fivestar">☆☆☆☆☆</label>
+
+                    <label for="treestar"><input type="radio" name="rating" id="treestar" value="3">☆☆☆</label>
+
+                    <label for="fourstar"><input type="radio" name="rating" id="fourstar" value="4">☆☆☆☆
+                    </label>
+
+
+                    <label for="fivestar"> <input type="radio" name="rating" id="fivestar" value="5">☆☆☆☆☆</label>
                 </div>
             </fieldset>
 
@@ -67,30 +67,28 @@
 
             <!-- Useful Features -->
             <fieldset class="usefeat">
-                <legend>Useful Features</legend>
+                <legend>Which features did you find useful in the product?
+                    <i>(check all that apply)</i>
+                </legend>
 
-                <input type="checkbox" id="durability" name="features" value="Durability">
-                <label for="durability">Durability</label>
-
-                <input type="checkbox" id="easeofuse" name="features" value="Ease of Use">
-                <label for="easeofuse">Ease of Use</label>
-
-                <input type="checkbox" id="performance" name="features" value="Performance">
-                <label for="performance">Performance</label>
-
-                <input type="checkbox" id="design" name="features" value="Design">
-                <label for="design">Design</label>
+                <label for="durability"> <input type="checkbox" id="durability" name="features"
+                        value="Durability">Durability</label>
+                <label for="easeofuse"> <input type="checkbox" id="easeofuse" name="features" value="Ease of Use">Ease
+                    of Use</label>
+                <label for="performance"><input type="checkbox" id="performance" name="features"
+                        value="Performance">Performance</label>
+                <label for="design"><input type="checkbox" id="design" name="features" value="Design">Design</label>
             </fieldset>
 
             <!-- Written Review -->
             <label for="writtenreview">
-                Written Review (optional)
+                Written Review (optional)<textarea name="writtenreview" id="writtenreview" rows="5"></textarea>
             </label>
-            <textarea name="writtenreview" id="writtenreview" rows="5"></textarea>
+
 
             <!-- User Name -->
-            <label for="yourname">User Name (optional)</label>
-            <input type="text" name="yourname" id="yourname">
+            <label for="yourname">User Name (optional) <input type="text" name="yourname" id="yourname"></label>
+
 
             <!-- Submit Button -->
             <input type="submit" name="submit" id="submit" value="Submit Review">

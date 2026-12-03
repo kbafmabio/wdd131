@@ -1,27 +1,71 @@
-:root {}
+:root {
+    --primary-color: rgb(146, 77, 143);
+    --secondary-color: rgba(109, 106, 106, 0);
+    --text-color: rgb(7, 6, 7);
+    --white: rgb(255, 255, 255);
+    --border: #ddd;
+}
 
 /* Only color the field once something has been typed */
-
 
 .prev {
     max-width: 700px;
     margin: 44px auto;
     padding: 30px;
-    background-color: #808080;
-    border: 1px solid #ddd;
+    background-color: var(--seconday-color);
+    border: 1px solid var(--border);
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     display: grid;
     gap: 12px;
 }
 
-/*label*/
-.prev label {
-    margin-inline-end: 1rem;
-    font-weight: bold;
-    color: #6d071a;
-    margin-top: 8px;
+.prev fieldset {
+    margin: 2rem 0;
+    border: none;
+    padding: .5rem 2%;
+}
 
+.prev legend {
+    color: var(--primary-color);
+    font-weight: 400;
+    padding: .5rem;
+}
+
+/*label*/
+.star {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.star label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.star input[type="radio"] {
+    margin-bottom: 5px;
+}
+
+.usefeat label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.usefeat input[type="checkbox"] {
+    margin: 0;
 }
 
 /*text fields, select and text area*/
@@ -44,9 +88,9 @@
 }
 
 .prev input[type="text"]:not(:placeholder-shown):valid {
-    background-color: #d8f5d8;
-    color: #14532d;
-    border-color: #14532d;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border-color: var(--bor);
 }
 
 .prev input[type="text"]:not(:placeholder-shown):invalid {
@@ -55,11 +99,6 @@
     border-color: #9b1c1c;
 }
 
-.usefeat {
-    display: block;
-    direction: row;
-
-}
 
 /*textarea*/
 .prevtexarea {
@@ -81,26 +120,17 @@ textarea:focus {
 .prev input[type="submit"] {
     margin-top: 15px;
     padding: 12px 20px;
-    background-color: #6d071a;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--text-color);
     border: none;
     border-radius: 5px;
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
+
 }
 
 /*button hover*/
 .prev input[type="submit"]:hover {
-    background-color: #0a0a30;
-}
-
-input:required:invalid,
-select:required:invalid {
-    border-color: #ccc;
-}
-
-input:required:valid,
-select:required:valid {
-    border-color: #28a745;
+    background-color: var(--white);
 }
