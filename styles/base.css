@@ -3,6 +3,7 @@
     padding: 0;
 }
 
+
 header {
     background-color: rgb(146, 77, 143);
     text-align: center;
@@ -100,6 +101,13 @@ p {
 h4 {
     text-align: left;
 
+}
+
+section {
+    margin: 2rem;
+    background-color: rgb(211, 211, 211);
+    border: 1px solid rgb(83, 32, 81);
+    border-radius: 10px;
 }
 
 .card li {
