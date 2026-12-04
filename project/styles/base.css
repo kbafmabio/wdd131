@@ -1,0 +1,30 @@
+:root {
+    --primary-color: #ff7f00;
+    --secondary-color: #0080ff;
+    --background-color: #f8fcfd;
+    --text-color: #001014;
+    --border: #d8d3d3;
+    --white: #ffffff;
+
+}
+
+body {
+    font-family: 'Merriweather Sans', sans-serif;
+}
+
+main {
+    background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Roboto mono', monospace;
+}
+
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
