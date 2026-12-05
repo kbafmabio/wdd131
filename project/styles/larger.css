@@ -9,19 +9,32 @@
         margin: auto;
     }
 
-    /*----------- BODY --------------*/
+    header {
+        display: grid;
+        grid-template-columns: 100px 1fr auto;
+        align-items: center;
+        padding: .5rem 2%;
+    }
 
+    #menu {
+        display: none;
+    }
 
+    .navigation {
+        display: block;
+        grid-column: 3;
+        width: auto;
+    }
 
-    /*----------- HEADER --------------*/
-
-
-
-    /*----------- NAVIGATION --------------*/
+    .navigation li {
+        display: block;
+        flex: 1 1 100%;
+    }
 
     .navigation ul {
         display: flex;
-        margin-left: 2%;
+        justify-content: flex-end;
+        align-items: center;
     }
 
     .navigation ul li {
@@ -29,16 +42,6 @@
     }
 
     .navigation ul li a {
-        padding: .5rem 2rem;
+        padding: .75rem;
     }
-
-
-    /*----------- MAIN --------------*/
-
-
-
-    /*----------- FOOTER --------------*/
-
 }
-
-/* end of media query */

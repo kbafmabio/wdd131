@@ -16,21 +16,20 @@ body {
 
 /*----------- HEADER --------------*/
 header {
+    display: grid;
+    grid-template-columns: 100px 1fr 40px;
+    align-items: center;
     padding: .5rem 2%;
     background-color: var(--secondary-color);
-    position: relative;
+    border: 1px solid var(--border);
+    box-shadow: 0 0 20px var(--secondary-color);
 }
 
 .site-title {
     font-size: 1.5rem;
     font-weight: bold;
     color: var(--white);
-    position: absolute;
-    top: 50%;
-    left: 0;
-    transform: translateY(-50%);
     text-align: center;
-    width: 100%;
 }
 
 .logo {
@@ -40,8 +39,30 @@ header {
 }
 
 /*----------- NAVIGATION --------------*/
+#menu {
+    display: block;
+    font-size: 2rem;
+    border: none;
+    background: none;
+    color: var(--background-color);
+    cursor: pointer;
+}
+
+#menu::before {
+    content: "≡";
+}
+
+
 .navigation {
+    display: none;
     background-color: var(--primary-color);
+    grid-column: 1/-1;
+    width: 100%;
+}
+
+/* Display navigation when clicked */
+.navigation.show {
+    display: block;
 }
 
 .navigation ul {
@@ -54,7 +75,7 @@ header {
     border-bottom: solid 1px var(--border);
 }
 
-.navigation ul li a {
+.navigation a {
     display: block;
     background-color: var(--primary-color);
     color: var(--white);
@@ -64,12 +85,18 @@ header {
     text-align: center;
 }
 
-.navigation ul li.active a {
+.navigation  li.active a{
     background-color: var(--background-color);
     color: var(--text-color);
 }
+
 .navigation ul li a:hover {
     background-color: var(--secondary-color);
+}
+
+/* Change hamburger icon to X */
+#menu.show::before {
+    content: "x";
 }
 
 /*----------- MAIN --------------*/
