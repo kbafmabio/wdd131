@@ -61,7 +61,7 @@
         width: 100%;
         height: 750px;
         object-fit: cover;
-        filter: contrast(.3) brightness(1.7) saturate(.2);
+        filter: contrast(.7) brightness(1.7) saturate(.5);
 
 
     }
@@ -102,5 +102,13 @@
         content: "⛅";
         margin-left: 1rem;
     }*/
+
+    .figcard {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-gap: 1rem;
+        position: absolute;
+        top: 50px;
+
+    }
 
 }
