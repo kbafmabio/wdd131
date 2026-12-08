@@ -122,7 +122,7 @@ h3 {
 }
 
 section {
-    border: 1px solid var(--secondary-color);
+    border: 1px solid var(--border);
     border-radius: 5px;
     padding: .5rem;
     margin: .3rem;
@@ -132,17 +132,17 @@ section {
 .figcard {
     display: grid;
     grid-template-columns: 1fr;
-    margin: 1rem;
-    padding: 1rem;
+    margin: .5rem;
+    padding: .3rem;
     justify-content: space-between;
 }
 
 figure {
-    margin: 1rem;
-    padding: 1rem;
-    border: 1px solid rgb(99, 17, 99);
+    margin: .5rem;
+    padding: .3rem;
+    border: 1px solid var(--white);
     border-radius: 10px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 0px 10px var(--white);
     display: flex;
     flex-direction: column;
 }
@@ -150,7 +150,7 @@ figure {
 figure img {
     width: 100%;
     border-radius: 10px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 0px 10px var(--white);
     aspect-ratio: 16/9;
     object-fit: cover;
 }
@@ -159,7 +159,7 @@ figcaption {
     font-size: 1rem;
     font-weight: 500;
     margin-top: 0.5rem;
-    color: rgb(99, 17, 99);
+    color: var(--text-color);
     text-align: center;
 }
 
