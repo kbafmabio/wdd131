@@ -119,13 +119,12 @@
     }
 
     .contact-form {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        display: block;
         gap: 15px;
     }
 
     .contact-form label {
-        align-self: end;
+        align-self: self-start;
     }
 
     .contact-form input,
@@ -133,10 +132,13 @@
         margin-bottom: 10px;
     }
 
-    .contact-form label[for="message"],
-    .contact-form textarea,
-    .contact-form button {
-        grid-column: 1 / 3;
+    /*  .contact-form button {
+        text-align: center;
+        align-self: center;
     }
+
+   .contact-form label[for="message"],
+    .contact-form textarea,
+    */
 
 }
