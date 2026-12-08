@@ -39,7 +39,7 @@
         </nav>
     </header>
 
-    <main>
+    <>
         <div class="hero">
             <picture>
                 <source srcset="images/hero-large.webp" media="(min-width: 1000px)">
@@ -47,27 +47,24 @@
                 <img src="images/hero-small.webp" alt="chicken image" width="500" height="250">
             </picture>
         </div>
+        <section class="contact-section">
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you! Send us a message.</p>
 
+            <form method="get" action="thankyou.html" class="contact-form">
 
-        <main>
-            <section class="contact-section">
-                <h1>Contact Us</h1>
-                <p>We would love to hear from you! Send us a message.</p>
-
-                <form method="get" action="thankyou.html" class="contact-form">
-
-                    <label for="fullname">Full Name</label>
+                <label for="fullname">Full Name
                     <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"
                         autocomplete="name" required>
-
-                    <label for="email">Email Address</label>
+                </label>
+                <label for="email">Email Address
                     <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email"
                         required>
-
-                    <label for="phone">Phone Number</label>
+                </label>
+                <label for="phone">Phone Number
                     <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" autocomplete="tel">
-
-                    <label for="subject">Subject</label>
+                </label>
+                <label for="subject">Subject
                     <select id="subject" name="subject" required>
                         <option value="" disabled selected>Select a subject</option>
                         <option value="General Inquiry">General Inquiry</option>
@@ -76,22 +73,21 @@
                         <option value="Feedback">Feedback</option>
                         <option value="Other">Other</option>
                     </select>
-
-                    <label for="message">Your Message</label>
+                </label>
+                <label for="message">Your Message
                     <textarea id="message" name="message" rows="6" placeholder="Write your message here..."
-                        required></textarea>
+                        required></textarea></label>
 
-                    <button type="submit">Send Message</button>
+                <button type="submit">Send Message</button>
 
-                </form>
-            </section>
+            </form>
+        </section>
+
         </main>
-
-    </main>
-    <footer>
-        <p>&copy; <span id="currentyear"></span> 🌸Kouassi Bienvenue Adjoua Felicite 🌸MSaveur Restaurant</p>
-        <p>Last modified: <span id="lastModified"></span></p>
-    </footer>
+        <footer>
+            <p>&copy; <span id="currentyear"></span> 🌸Kouassi Bienvenue Adjoua Felicite 🌸MSaveur Restaurant</p>
+            <p>Last modified: <span id="lastModified"></span></p>
+        </footer>
 </body>
 
 </html>

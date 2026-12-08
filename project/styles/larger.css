@@ -113,5 +113,30 @@
         top: 50px;
     }
 
+    .contact-section {
+        max-width: 800px;
+        padding: 40px;
+    }
+
+    .contact-form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .contact-form label {
+        align-self: end;
+    }
+
+    .contact-form input,
+    .contact-form select {
+        margin-bottom: 10px;
+    }
+
+    .contact-form label[for="message"],
+    .contact-form textarea,
+    .contact-form button {
+        grid-column: 1 / 3;
+    }
 
 }
