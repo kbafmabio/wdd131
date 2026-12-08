@@ -45,7 +45,7 @@ const pastry = [
         "title": "Apple Pie",
         "price": 2000,
         "goal": "A homemade pastry filled with sweet apples and cinnamon.",
-        "photoUrl": "https://images.unsplash.com/photo-1562007908-17c67e878c5d?w=600"
+        "photoUrl": "https://www.errenskitchen.com/wp-content/uploads/2024/09/Old-Fashioned-Apple-Spice-Pie.jpg"
     },
     {
         "title": "Donut",
