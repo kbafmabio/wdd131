@@ -61,8 +61,6 @@
         width: 100%;
         height: 750px;
         object-fit: cover;
-        filter: contrast(.7) brightness(1.7) saturate(.5);
-
 
     }
 
